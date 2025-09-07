@@ -1,0 +1,7 @@
+# How to Run/ Use this Project
+# go to folder
+# 1. First create a fresh venv like python -m venv env
+# 2. Active venv like env\scripts\activate
+# 3. go to project folder, then reinstall requirenets.txt file like pip freeze > requirements.txt
+# 4. run jupyter notebook on VS Code/command prompt then one more new cmd
+# 5. run flask app like application.py then open link/ open any search engine/browser then give the value
